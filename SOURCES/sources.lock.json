@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "quota-4.11.tar.gz",
+      "gost12": "892b83dd618c81d8de31cdd83d5f6f9f48a326363e0d19b9ea3508a7a354667f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "quota-4.11.tar.gz",
+      "remote_url": "https://downloads.sourceforge.net/project/linuxquota/quota-tools/4.11/quota-4.11.tar.gz",
+      "sha256": "0a51b8f920254d8e83c34a4c3082b7d241f5d6fd65188afadf29859d5223ef78",
+      "size": 550311,
+      "token": "https://downloads.sourceforge.net/project/linuxquota/quota-tools/4.11/quota-4.11.tar.gz",
+      "wanted": "quota-4.11.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "linuxquota",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.11-1",
+    "name": "linuxquota",
+    "release": "1",
+    "version": "4.11"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "linuxquota.spec",
+    "gost12": "76db23d5d79f9aa168e5e127dc589657cc8c4cb2b5a1cda856f8faa8fed06d37",
+    "preprocessed_sha256": "064269f5d219bb384e000ab133ac0595bb2e4c64e0d9a9cb2731dfdc82d418f2",
+    "sha256": "4d47ce1ba0ea855890c2a8ae6250609eb4fdf5b618059a3e5fd7920de79452c3"
+  }
+}
